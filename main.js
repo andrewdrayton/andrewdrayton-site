@@ -5,7 +5,7 @@
     type: "file",
     id: "assets/reel-1080.mp4",
     idSmall: "assets/reel-720.mp4",
-    poster: "assets/reel-poster.jpg"
+    poster: "assets/reel-poster.png"
   };
 
   document.getElementById("yr").textContent = "© " + new Date().getFullYear();

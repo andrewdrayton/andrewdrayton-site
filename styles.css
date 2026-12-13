@@ -78,7 +78,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 .press-list span { font-size: 15px; font-weight: 500; opacity: .75; text-align: right; }
 
 .contact { min-height: 70svh; }
-.mail { font-family: var(--display); text-transform: uppercase; font-size: clamp(34px, 8vw, 128px); line-height: 1; text-decoration: none; border-bottom: 6px solid currentColor; word-break: break-word; }
+.mail { font-family: var(--display); text-transform: uppercase; font-size: clamp(34px, 8vw, 128px); line-height: 1.15; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: .12em; text-decoration-skip-ink: none; word-break: break-word; }
 
 .reel-wrap { background: var(--ink); padding: 0 var(--pad) 72px; }
 .reel { position: relative; aspect-ratio: 16 / 9; width: min(100%, calc(max(var(--avail, 100svh), 200px) * 16 / 9)); margin: 0; background: #151515; overflow: hidden; }
